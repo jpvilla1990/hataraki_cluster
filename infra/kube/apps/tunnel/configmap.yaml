@@ -6,10 +6,14 @@ metadata:
 data:
   sshd_config: |
     Port 2222
-    Port 2223
     GatewayPorts yes
-    PasswordAuthentication yes
+    PubkeyAuthentication yes
+    PasswordAuthentication no
+    KbdInteractiveAuthentication no
+    PermitEmptyPasswords no
+    PermitRootLogin no
     AllowTcpForwarding yes
     PermitOpen any
-    PubkeyAuthentication yes
+    X11Forwarding no
+    AllowAgentForwarding no
     AuthorizedKeysFile /config/.ssh/authorized_keys
