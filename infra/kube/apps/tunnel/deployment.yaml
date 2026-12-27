@@ -36,7 +36,7 @@ spec:
             - name: PGID
               value: "1000"
             - name: PASSWORD_ACCESS
-              value: "false"
+              value: "true"
             - name: USER_NAME
               value: "admin"
             - name: USER_PASSWORD
