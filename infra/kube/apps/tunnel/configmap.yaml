@@ -6,6 +6,7 @@ metadata:
 data:
   sshd_config: |
     Port 2222
+    Port 2223
     GatewayPorts yes
     PubkeyAuthentication yes
     PasswordAuthentication no
