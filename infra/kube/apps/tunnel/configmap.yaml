@@ -8,13 +8,8 @@ data:
     Port 2222
     Port 2223
     GatewayPorts yes
-    PubkeyAuthentication yes
-    PasswordAuthentication no
-    KbdInteractiveAuthentication no
-    PermitEmptyPasswords no
-    PermitRootLogin no
+    PasswordAuthentication yes
     AllowTcpForwarding yes
     PermitOpen any
-    X11Forwarding no
-    AllowAgentForwarding no
+    PubkeyAuthentication yes
     AuthorizedKeysFile /config/.ssh/authorized_keys
